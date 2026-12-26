@@ -1,0 +1,62 @@
+{
+  "config": {
+    "experiment_name": "demo_chua",
+    "data_path": "data/chua_xz.csv",
+    "has_header": "auto",
+    "cols": null,
+    "max_rows": null,
+    "target_col": 0,
+    "train_ratio": 0.5,
+    "horizons": [
+      1,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24
+    ],
+    "noise_level": 0.0,
+    "dt": 0.02,
+    "theiler": 15,
+    "seed": 42,
+    "max_tau": 100,
+    "max_m": 8,
+    "max_init_vars": 3,
+    "fnn_threshold": 0.01,
+    "R_thresh": 10.0,
+    "A_thresh": 2.0,
+    "relevance_gate": true,
+    "include_local_lags": false,
+    "use_pykan": true,
+    "kan_seeds": 5,
+    "kan_hidden": 6,
+    "kan_grid": 8,
+    "baseline_lag_window": 10,
+    "output_dir": "outputs"
+  },
+  "selected_coords": [
+    [
+      "x",
+      0
+    ],
+    [
+      "z",
+      0
+    ],
+    [
+      "z",
+      16
+    ]
+  ],
+  "active_vars": [
+    "x",
+    "z"
+  ],
+  "attractor_diagnostics": {
+    "Uzal_L": -1.2293578096211688,
+    "KaplanGlass_Lambda": 0.9489110937964853,
+    "CorrDim_D2": 1.90791384155905,
+    "LLE_Rosenstein": 0.8009349998758055
+  }
+}

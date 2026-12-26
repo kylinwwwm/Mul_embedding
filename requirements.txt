@@ -1,0 +1,19 @@
+# Core dependencies (required for MDEP_R_Toolbox)
+
+numpy>=1.24.0
+
+scipy>=1.10.0
+
+pandas>=2.0.0
+
+matplotlib>=3.7.0
+
+openpyxl>=3.1.0
+
+
+
+# Optional: uncomment below if you want to set use_pykan=True in run_experiment.py
+
+torch>=2.0.0
+pykan>=0.2.0
+
